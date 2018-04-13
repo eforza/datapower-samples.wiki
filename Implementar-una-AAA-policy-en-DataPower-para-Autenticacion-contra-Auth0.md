@@ -18,7 +18,7 @@ TODO: Imagen
 
 * Configurar el método de Verificar:
 
-* *  En este caso vamos  ausar “Remotely retrieve JWK" y utilizar la url que provee Auth0, en tst es:  https://HOST_AUTH0.com/.well-known/jwks.json
+* *  En este caso vamos  ausar “Remotely retrieve JWK" y utilizar la url que provee Auth0, por ejemplo:  https://HOST_AUTH0.com/.well-known/jwks.json
 
 *  *   Configurar el SSL Client Profile para poder invocar a una url con HTTPS
 
