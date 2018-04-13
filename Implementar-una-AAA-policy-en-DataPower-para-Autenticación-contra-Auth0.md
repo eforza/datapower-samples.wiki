@@ -1,4 +1,4 @@
-# Crear una AAA policy en Datapower
+## Crear una AAA policy en Datapower
 
 1. Agregar una política AAA
 
@@ -36,7 +36,7 @@ TODO: Imagen
 
 
 
-# Agregar una AAA policy a un servicio
+## Agregar una AAA policy a un servicio
 
 1. Seleccionar el ícono de AAA
 
@@ -58,7 +58,7 @@ TODO: Imagen
 
 
 
-# Invocación de servicios
+## Invocación de servicios
 
 El estándar JWT indica que las API deben recibir en el encabezado de la solicitud HTTP de la invocación, el Token se debe enviar en el header Authorization de la siguiente forma:
 
