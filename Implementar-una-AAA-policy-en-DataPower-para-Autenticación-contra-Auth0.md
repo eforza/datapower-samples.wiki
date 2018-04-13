@@ -14,15 +14,13 @@ TODO: Imagen
 
 4. Configurar el objeto JWT validador.
 
-TODO: Imagen
+* Configurar exactamente los mismos valores para los campos de Issuer y Audience que se utilizaron para generar el token. Si hay algún desajuste, la validación fallará.
 
-    * Configurar exactamente los mismos valores para los campos de Issuer y Audience que se utilizaron para generar el token. Si hay algún desajuste, la validación fallará.
+* Configurar el método de Verificar:
 
-    * Configurar el método de Verificar:
+* *  En este caso vamos  ausar “Remotely retrieve JWK" y utilizar la url que provee Auth0, en tst es:  https://HOST_AUTH0.com/.well-known/jwks.json
 
-        * En este caso vamos  ausar “Remotely retrieve JWK" y utilizar la url que provee Auth0, en tst es:  https://HOST_AUTH0.com/.well-known/jwks.json
-
-        * Configurar el SSL Client Profile para poder invocar a una url con HTTPS
+*  *   Configurar el SSL Client Profile para poder invocar a una url con HTTPS
 
         [JSON Web Key Set (JWKS)](https://auth0.com/docs/jwks)
 
